@@ -1,0 +1,18 @@
+# Thu muc sinh ra khi bien dich .NET
+**/bin/
+**/obj/
+
+# Tep cau hinh ca nhan
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Tep chua thong tin nhay cam
+.env
+.env.*
+secrets.json
+
+# Tep tam cua he dieu hanh
+.DS_Store
+Thumbs.db
